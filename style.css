@@ -1,0 +1,96 @@
+:root{
+  --bg:#f2f2f2;
+  --card:#fcb8b8;
+  --text:#111;
+  --accent:#000;
+}
+
+body.dark{
+  --bg:#121212;
+  --card:#1f1f1f;
+  --text:#fff;
+  --accent:#4dabf7;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family:system-ui, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.35s ease;
+}
+
+header{
+  text-align:center;
+  padding:25px;
+}
+
+.controls{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:15px 0;
+}
+
+input{
+  padding:10px;
+  width:260px;
+  border-radius:8px;
+  border:1px solid #bbb;
+}
+
+button{
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:var(--accent);
+  color:#fff;
+}
+
+.cards{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:var(--card);
+  padding:14px 18px;
+  border-radius:12px;
+  min-width:140px;
+  box-shadow:0 4px 10px rgba(0,0,0,.1);
+  transition:.25s;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+}
+
+.card span{
+  font-size:12px;
+  opacity:.6;
+}
+
+#errorMsg{
+  margin:10px;
+  color:#ff4d4d;
+}
+
+.hidden{
+  display:none;
+}
+
+#map{
+  height:450px;
+  width:92%;
+  margin:20px auto;
+  border-radius:16px;
+  overflow:hidden;
+}

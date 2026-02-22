@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IP Tracker Pro</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+</head>
+
+<body class="light">
+
+<header>
+  <h1>IP Address Tracker</h1>
+
+  <div class="controls">
+    <input id="searchInput" placeholder="Enter IP or domain" />
+    <button id="searchBtn">Search</button>
+    <button id="themeToggle">🌙</button>
+  </div>
+
+  <p id="errorMsg" class="error hidden"></p>
+
+  <div class="cards">
+    <div class="card"><span>IP</span><p id="ip">—</p></div>
+    <div class="card"><span>Location</span><p id="location">—</p></div>
+    <div class="card"><span>Timezone</span><p id="timezone">—</p></div>
+    <div class="card"><span>ISP</span><p id="isp">—</p></div>
+  </div>
+</header>
+
+<main>
+  <div id="map"></div>
+</main>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
